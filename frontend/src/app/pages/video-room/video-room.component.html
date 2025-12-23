@@ -1,0 +1,16 @@
+<div class="video-container">
+    <div id="jitsi-iframe" style="height: 100%; width: 100%;"></div>
+
+    <!-- Custom Control Toolbar -->
+    <div class="custom-toolbar">
+        <button (click)="startLocalRecording()" class="record-btn">
+            Start Local Recording
+        </button>
+        <button (click)="stopLocalRecording()" class="record-stop-btn">
+            Stop Recording
+        </button>
+        <button (click)="handleManualLeave()" class="leave-btn">
+            Leave Meeting
+        </button>
+    </div>
+</div>

@@ -1,0 +1,24 @@
+<div class="dashboard-container">
+    <header>
+        <h1>Welcome, {{ username }}</h1>
+        <button (click)="logout()">Logout</button>
+    </header>
+
+    <div class="actions">
+        <div class="card">
+            <h3>Create New Meeting</h3>
+            <p>Start a new video conference instantly.</p>
+            <div class="button-group">
+                <button (click)="createMeeting(false)">Start Video Call</button>
+                <button (click)="createMeeting(true)" class="secondary">Start Audio Call</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Join Meeting</h3>
+            <p>Enter a room name to join.</p>
+            <input type="text" [(ngModel)]="roomNameInput" placeholder="Room Name e.g. room-xxxx">
+            <button (click)="joinMeeting()">Join Call</button>
+        </div>
+    </div>
+</div>

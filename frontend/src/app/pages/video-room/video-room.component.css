@@ -1,0 +1,70 @@
+.video-container {
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+    /* Needed for absolute positioning of toolbar */
+}
+
+.custom-toolbar {
+    position: absolute;
+    top: 20px;
+    /* Moved to top to avoid overlapping Jitsi toolbar */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    display: flex;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px 20px;
+    border-radius: 30px;
+    backdrop-filter: blur(5px);
+}
+
+button.record-btn {
+    background-color: #ef4444;
+    /* Red-500 */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+button.record-btn:hover {
+    background-color: #dc2626;
+}
+
+button.record-stop-btn {
+    background-color: #374151;
+    /* Dark Gray */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button.record-stop-btn:hover {
+    background-color: #1f2937;
+}
+
+button.leave-btn {
+    background-color: #dc2626;
+    /* Darker Red */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button.leave-btn:hover {
+    background-color: #b91c1c;
+}
